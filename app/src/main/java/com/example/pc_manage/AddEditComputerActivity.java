@@ -14,7 +14,7 @@ import android.widget.Toast;
 import com.google.android.material.textfield.
 TextInputEditText;
 import java.util.Calendar;
-import  com.example.pc_manage.R;
+
 
 public class AddEditComputerActivity extends AppCompatActivity {
 

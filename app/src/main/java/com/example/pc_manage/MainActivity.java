@@ -15,9 +15,6 @@ import android.content.DialogInterface;
 import android.widget.EditText;
 import android.text.InputType;
 
-import  com.example.pc_manage.R;
-
-
 public class MainActivity extends AppCompatActivity {
 
     private RecyclerView recyclerView;
